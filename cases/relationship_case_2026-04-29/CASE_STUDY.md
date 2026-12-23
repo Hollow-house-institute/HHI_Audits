@@ -7,6 +7,10 @@
 - Severity: Moderate → High
 - Status: Active
 
+## Privacy & Consent Note
+
+This case is published as a governance analysis, not as a clinical, legal, or factual finding about any individual. The other party is not named, and direct identifiers (names, contact details, and private communications) have been omitted. Interpretations in this case are the author's analytical framing and should not be read as verified facts about another person's motives, health, or conduct. Material that could identify a private individual will be reviewed and, where appropriate, further anonymized or removed on request through Hollow House Institute.
+
 ## Observed Pattern
 Trigger:
 - Discovery of explicit communication with external parties
